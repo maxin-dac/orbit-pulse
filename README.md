@@ -87,7 +87,7 @@ orbit-pulse/
 
 ## Live demo
 
-<a href="https://orbitpulse.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> on Streamlit Community Cloud.
+<a href="https://spaceorbit.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> on Streamlit Community Cloud.
 
 ## Installation
 
