@@ -94,8 +94,8 @@ orbit-pulse/
 Prérequis : Python 3.10 ou ultérieur, Git.
 
 ```bash
-git clone https://github.com/maxin-dac/missions-spatiales.git
-cd missions-spatiales
+git clone https://github.com/maxin-dac/orbit-pulse.git
+cd orbit-pulse
 python -m venv .venv
 ```
 
