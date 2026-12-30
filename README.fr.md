@@ -1,4 +1,4 @@
-# OrbitPulse
+# 🚀 OrbitPulse
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white&style=flat" alt="Python 3.10+">
@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=flat" alt="GitHub Actions">
 </p>
 
-Application Streamlit bilingue (français et anglais) de suivi des lancements orbitaux en quasi temps réel : calendrier des prochains vols, résultats récents, objectifs des missions et statistiques du secteur du lancement.
+Application Streamlit bilingue (français et anglais) de suivi des lancements de missions spatiales en quasi temps réel : calendrier des prochains vols, résultats récents, objectifs des missions et statistiques du secteur du lancement.
 
 [English version](README.md)
 
