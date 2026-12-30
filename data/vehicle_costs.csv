@@ -1,0 +1,67 @@
+rocket,family,cost_musd,cost_basis,source,source_url,as_of,note_fr,note_en
+Ariane 6,Ariane,88,list,Next Spaceflight,https://nextspaceflight.com/rockets/92,2026,Tarif affiché pour la version Ariane 62,Listed price for the Ariane 62 version
+Ariane 62,Ariane,88,list,Next Spaceflight,https://nextspaceflight.com/rockets/92,2026,Tarif affiché sur la fiche véhicule,Price listed on the vehicle page
+Ariane 64,Ariane,106,list,Next Spaceflight,https://nextspaceflight.com/rockets/92,2026,Tarif affiché sur la fiche véhicule,Price listed on the vehicle page
+Astra Rocket 4,Astra Rocket,5,list,Next Spaceflight,https://nextspaceflight.com/rockets/283,2026,Tarif affiché sur la fiche véhicule,Price listed on the vehicle page
+Atlas V 551,Atlas,153,history,Internal history,,2006-2021,Prix médian sur 12 vols tarifés,Median price over 12 priced flights
+Atlas V N22,Atlas,110,estimate,Launch Library 2 (via spacelaunchschedule.com),https://spacelaunchschedule.com/launch/atlas-v-n22-starliner-1,2019,"Configuration habitée Starliner, estimation","Starliner crew configuration, estimate"
+Ceres-1S,Ceres-1,4.38,list,Next Spaceflight,https://nextspaceflight.com/rockets/225,2026,Tarif de la famille Ceres 1,Ceres 1 family price
+Electron,Electron,7.5,history,Internal history,,2017-2022,Prix médian sur 25 vols tarifés,Median price over 25 priced flights
+Epsilon S,Epsilon,39,history,Internal history,,2018-2021,Référence famille Epsilon,Epsilon family reference
+Eris-1,Eris,7,estimate,NewSpace Index,https://www.newspace.im/launchers/gilmour-space-technologies,2025,"Estimation de NewSpace Index, tarif non publié","NewSpace Index estimate, no published price"
+Falcon 9,Falcon,67,history,Internal history,,2018-2022,Variante Block 5,Block 5 variant
+Falcon Heavy,Falcon,90,history,Internal history,,2018-2019,Prix médian sur 3 vols tarifés,Median price over 3 priced flights
+Firefly Alpha,Firefly Alpha,15,list,Next Spaceflight / Firefly Aerospace,https://nextspaceflight.com/rockets/62,2026,Tarif catalogue,List price
+Firefly Alpha Block 2,Firefly Alpha,15,list,Firefly Aerospace / Orbital Intel,https://orbital-intel.com/news/firefly-alpha-block-2-targets-late-summer-debut,2026,Prix dédié annoncé pour Alpha Block 2,Quoted dedicated price for Alpha Block 2
+Gravity-1,Gravity,27.22,list,Next Spaceflight,https://nextspaceflight.com/rockets/294,2026,Tarif affiché sur la fiche véhicule,Price listed on the vehicle page
+GSLV Mk II,GSLV,47,history,Internal history,,2010-2021,Prix médian sur 8 vols tarifés,Median price over 8 priced flights
+H3,H3,50,list,Next Spaceflight,https://nextspaceflight.com/rockets/105,2026,Tarif cible affiché pour la famille H3,Target price listed for the H3 family
+H3-22,H3,50,list,Next Spaceflight,https://nextspaceflight.com/rockets/105,2026,Tarif cible affiché pour la famille H3,Target price listed for the H3 family
+H3-24,H3,50,list,Next Spaceflight,https://nextspaceflight.com/rockets/105,2026,Tarif cible affiché pour la famille H3,Target price listed for the H3 family
+H3-30,H3,50,list,Next Spaceflight,https://nextspaceflight.com/rockets/105,2026,Tarif cible affiché pour la famille H3,Target price listed for the H3 family
+HANBIT-Nano,HANBIT,2.7,estimate,Innospace / Chosun Biz,https://biz.chosun.com/en/en-finance/2025/10/28/ZR4TNOENGZFUHMOFUWTJZC43KM/,2025,Estimation à partir du prix au kg visé (27 à 33 k$ pour 90 kg),Estimate from target price per kg ($27k to $33k for 90 kg)
+KAIROS,KAIROS,9,list,Next Spaceflight,https://nextspaceflight.com/rockets/297,2026,Tarif affiché sur la fiche véhicule,Price listed on the vehicle page
+Kuaizhou 11,Kuaizhou,28.3,history,Internal history,,2020,Prix médian sur 1 vol tarifé,Median price over 1 priced flight
+Kuaizhou 1A,Kuaizhou,5.8,history,Internal history,,2017-2022,Prix médian sur 15 vols tarifés,Median price over 15 priced flights
+Long March 2C,Long March,30.8,history,Internal history,,1982-2022,Prix médian sur 46 vols tarifés,Median price over 46 priced flights
+Long March 2C/YZ-1S,Long March,30.8,list,Next Spaceflight,https://nextspaceflight.com/rockets/111,2026,Variante du Long March 2C,Long March 2C variant
+Long March 2D,Long March,29.75,history,Internal history,,1992-2022,Prix médian sur 44 vols tarifés,Median price over 44 priced flights
+Long March 2F/G,Long March,45,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,Référence Long March 2F,Long March 2F reference
+Long March 3B/E,Long March,29.15,history,Internal history,,2007-2022,Prix médian sur 41 vols tarifés,Median price over 41 priced flights
+Long March 4B,Long March,64.68,history,Internal history,,1999-2021,Prix médian sur 29 vols tarifés,Median price over 29 priced flights
+Long March 4C,Long March,64.68,history,Internal history,,2006-2022,Prix médian sur 29 vols tarifés,Median price over 29 priced flights
+Long March 5,Long March,60,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,Estimation CASC / analystes,CASC / analyst estimate
+Long March 5B,Long March,55,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,Estimation CASC / analystes,CASC / analyst estimate
+Long March 6,Long March,19,history,Internal history,,2015-2021,Prix médian sur 8 vols tarifés,Median price over 8 priced flights
+Long March 8,Long March,27,history,Internal history,,2020,Prix médian sur 1 vol tarifé,Median price over 1 priced flight
+LVM-3 (GSLV Mk III),GSLV,62,history,Internal history,,2014-2019,Libellé historique GSLV Mk III,Historical label GSLV Mk III
+Minotaur I,Minotaur,40,history,Internal history,,2000-2021,Prix médian sur 12 vols tarifés,Median price over 12 priced flights
+Minotaur IV,Minotaur,46,history,Internal history,,2010-2020,Prix médian sur 5 vols tarifés,Median price over 5 priced flights
+Neutron,Neutron,70,list,Rocket Lab / Payload (2026),https://payloadspace.com/rocket-lab-ups-neutron-launch-price-ahead-of-27-debut/,2026,"Tarif dédié relevé à 70 M$ (52,5 M$ auparavant)",Dedicated price raised to $70M (previously $52.5M)
+New Glenn,New Glenn,68,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,"Estimation d'analystes, Blue Origin ne publie pas de tarif","Analyst estimate, Blue Origin does not publish a price"
+Nova,Nova,3,target,Stoke Space / Orbital Intel,https://orbital-intel.com/news/stoke-space-nova-booster-arrives-moses-lake-debut-launch,2026,"Objectif de prix évoqué, tarif non publié","Reported target price, no published price"
+Nuri,KSLV,30,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,Données budgétaires KARI,KARI budget data
+Pegasus XL,Pegasus,40,history,Internal history,,1994-2021,Prix médian sur 30 vols tarifés,Median price over 30 priced flights
+Proton-M,Proton / UR-500,65,history,Internal history,,2021,Prix médian sur 1 vol tarifé,Median price over 1 priced flight
+PSLV,PSLV,31,history,Internal history,,2008-2022,Référence PSLV-XL,PSLV-XL reference
+PSLV-DL,PSLV,21,history,Internal history,,2007-2022,Référence variantes légères PSLV-CA / QL,Light PSLV-CA / QL variant reference
+PSLV-XL,PSLV,31,history,Internal history,,2008-2022,Prix médian sur 24 vols tarifés,Median price over 24 priced flights
+RFA One,RFA,3.5,target,Rocket Factory Augsburg (2021),https://www.rfa.space/german-microlauncher-start-up-rocket-factory-announces-unrivalled-low-price-of-eur-3-million-per-rocket-launch/,2021,Objectif de 3 M€ par vol,€3M per launch target
+Soyuz 2.1a,Soyuz,17.42,history,Internal history,,2004-2022,Prix médian sur 25 vols tarifés,Median price over 25 priced flights
+Soyuz 2.1a/Fregat-M,Soyuz,23,history,Internal history,,2018-2022,Prix médian sur 6 vols tarifés,Median price over 6 priced flights
+Soyuz 2.1b,Soyuz,20,history,Internal history,,2016-2022,Prix médian sur 7 vols tarifés,Median price over 7 priced flights
+Soyuz 2.1b/Fregat,Soyuz,25,history,Internal history,,2016-2021,Prix médian sur 18 vols tarifés,Median price over 18 priced flights
+Soyuz 2.1b/Fregat-M,Soyuz,25,history,Internal history,,2017-2022,Prix médian sur 13 vols tarifés,Median price over 13 priced flights
+Soyuz 2.1b/Volga,Soyuz,25,list,Next Spaceflight,https://nextspaceflight.com/rockets/142,2026,Variante Fregat / Volga,Fregat / Volga variant
+Space Launch System (SLS),Space Launch System,2200,program,NASA / Wikipedia,https://en.wikipedia.org/wiki/Space_Launch_System,2024,"Coût de production et d'exploitation du lanceur, hors Orion","Rocket production and operations cost, excluding Orion"
+Spectrum,Spectrum,11.7,target,moontomars.space,https://www.moontomars.space/space-companies/isar-aerospace,2026,"Objectif d'environ 10 M€ par vol, converti en dollars","Aimed at about €10M per launch, converted to dollars"
+SR75,SR75,4.1,estimate,NewSpace Index (Bloomberg),https://newspace.im/launchers/hyimpulse,2021,"Vol suborbital, coût indicatif","Suborbital flight, indicative cost"
+SSLV,SSLV,5,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,Estimation issue de la compilation ouverte (coût de fabrication ISRO),Estimate from the open compilation (ISRO manufacturing cost)
+Starship,Starship,10,target,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,Objectif annoncé par SpaceX pour un vol réutilisable,SpaceX stated goal for a reusable flight
+Vega-C,Vega,48,list,Launch Library 2 (via everylaunch.space),https://everylaunch.space/rockets/vega-c,2026,"Tarif indicatif, Arianespace ne publie pas de tarif","Indicative price, Arianespace does not publish a price"
+Vikram-I,Vikram,4.5,estimate,QuasarPost,https://quasarpost.com/diamonds-and-cab-to-orbit-indias-vikram-1-rocket-launches-a-new-era,2026,"Estimation de presse, tarif non publié","Press estimate, no published price"
+Vulcan,Vulcan,110,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,"Estimation ULA / analystes, ULA ne publie pas de tarif","ULA / analyst estimate, ULA does not publish a price"
+Vulcan VC4L,Vulcan,110,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,"Estimation ULA / analystes, ULA ne publie pas de tarif","ULA / analyst estimate, ULA does not publish a price"
+Vulcan VC4S,Vulcan,110,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,"Estimation ULA / analystes, ULA ne publie pas de tarif","ULA / analyst estimate, ULA does not publish a price"
+Vulcan VC6L,Vulcan,110,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,"Estimation ULA / analystes, ULA ne publie pas de tarif","ULA / analyst estimate, ULA does not publish a price"
+Zhuque-2E Block 2,Zhuque,25,estimate,juliensimon/launch-cost-to-leo (CC-BY-4.0),https://huggingface.co/datasets/juliensimon/launch-cost-to-leo,2024,"Déclarations publiques de LandSpace, référence Zhuque-2","LandSpace public statements, Zhuque-2 reference"

@@ -1,0 +1,46 @@
+name: Refresh launch data
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-launch-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh dataset
+        run: python scripts/fetch_launches.py
+      - name: Bump version and publish release
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "Dataset unchanged, no release"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          VERSION=$(python scripts/bump_version.py)
+          git add data/ VERSION
+          git commit -m "Data refresh, release v$VERSION"
+          git tag "v$VERSION"
+          git push
+          git push origin "v$VERSION"
+          gh release create "v$VERSION" --title "v$VERSION" --generate-notes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
